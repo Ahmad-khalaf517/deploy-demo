@@ -17,7 +17,7 @@ export default function ProductList() {
   return (
     <>
       <div className="row between">
-        <h1>Products</h1>
+        <h1>Products - <span style={{ color: 'red' }}>Develop</span></h1>
         <span className={health.isSuccess ? 'pill ok' : 'pill bad'}>
           API {health.isPending ? 'checking…' : health.isSuccess ? 'connected' : 'unreachable'}
         </span>
